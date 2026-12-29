@@ -4,11 +4,19 @@
 
 Fight through five trials as Ren, switching between five weapons in a painted isometric action RPG.
 
-## Brushfire · v8.0
+## Iron Rain · v9.0
 
-Try a walking guard, a quick reversal and a dodge in the middle of a cut. Ren plants her feet, leans into the turn and carries her stance into the dodge. The new swing paths take the blade around bent knees and keep long weapons clear of the court.
+Open with **Heavy → Quick** (K → J) and tap **Heavy** again to extend the sequence. You can tap both follow-ups during the opening attack. A dodge clears the queued attacks. Each move still costs stamina.
 
-Watch how the shoulders, chin and trailing leg react in succession when a blow lands. Fresh dry-brush trails trace the weapon edge, and a brief wash of reflected light catches cheekbones and lacquered armor. Turn on **Reduced flashes** to suppress the bright ink burst and reflected light.
+| Weapon | Heavy → Quick | Heavy → Quick → Heavy |
+| --- | --- | --- |
+| Dawn katana | Swallow turn steps aside and cuts upward | Falling petals ends with three cuts and a jumping chop on the last beat |
+| Reed spear | Pole rake sweeps low across a group | Kingfisher vaults into a long, narrow thrust |
+| Crescent axe | Barbed return hooks a target closer | Split oak rises and chops down |
+| Frost knife | Fox step slips sideways through two cuts | Night stitch pauses after two slices, then rises into a third |
+| Vowbreaker | Iron chime lifts the hammer from low guard | Aftershock drives the hammer into the ground twice |
+
+Watch Ren shift onto her front foot and lift her rear heel. On contact, her wrists give way before the weight settles into her hips. The new painted surfaces catch cooler light in shadow, with warm strokes along the face and armor. **Reduced flashes** suppresses the bright marks. **Impact shake** controls camera recoil.
 
 ## Reading the guardians
 
@@ -16,9 +24,9 @@ The Fox cuts down and returns with a rising stroke. The Iron Oni alternates betw
 
 The two courts now share textured brushwork with the fighters. The last two trials take place at dusk. Choose the perspective camera for a view of the temple lights across the lake.
 
-Open the game in a desktop browser with WebGL 2 enabled. The first load includes the artwork, music and game engine in a single 17 MB file. Checkpoints and settings stay in this browser on this device. For offline play, download [index.html](docs/index.html) using GitHub’s download button and open it in Chrome. The offline copy uses a separate save.
+Open the game in a desktop browser with WebGL 2 enabled. The first load includes the artwork, music and game engine in a single 17.5 MB file. Checkpoints and settings stay in this browser on this device. For offline play, download [index.html](docs/index.html) using GitHub’s download button and open it in Chrome. The offline copy uses a separate save.
 
-Choose **New journey** to build your character. In the character preview, press **1** or **2** to try either finisher before entering the court.
+Choose **New journey** to build your character. In the character preview, press **1** through **4** to rehearse all four routes before entering the court. On a controller use the triggers for the quick openings and click the left or right stick for the heavy openings.
 
 ## Linking attacks
 
