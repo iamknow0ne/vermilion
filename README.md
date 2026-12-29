@@ -4,13 +4,19 @@
 
 Fight through five trials as Ren, switching between five weapons in a painted isometric action RPG.
 
-## After Dusk · v7.0
+## Brushfire · v8.0
+
+Try a walking guard, a quick reversal and a dodge in the middle of a cut. Ren plants her feet, leans into the turn and carries her stance into the dodge. The new swing paths take the blade around bent knees and keep long weapons clear of the court.
+
+Watch how the shoulders, chin and trailing leg react in succession when a blow lands. Fresh dry-brush trails trace the weapon edge, and a brief wash of reflected light catches cheekbones and lacquered armor. Turn on **Reduced flashes** to suppress the bright ink burst and reflected light.
+
+## Reading the guardians
 
 The Fox cuts down and returns with a rising stroke. The Iron Oni alternates between a straight punch, an uppercut and a two-fist slam. The Bell Keeper swings the hammer across the court, brings it down diagonally and leaps into a ground strike. Watch the colored light on the masks during the windup. A red circle marks a slam. Dodge or move outside it before the landing.
 
 The two courts now share textured brushwork with the fighters. The last two trials take place at dusk. Choose the perspective camera for a view of the temple lights across the lake.
 
-Open the game in a desktop browser with WebGL 2 enabled. The first load includes the artwork, music and game engine in a single 16.8 MB file. Checkpoints and settings stay in this browser on this device. For offline play, download [index.html](docs/index.html) using GitHub’s download button and open it in Chrome. The offline copy uses a separate save.
+Open the game in a desktop browser with WebGL 2 enabled. The first load includes the artwork, music and game engine in a single 17 MB file. Checkpoints and settings stay in this browser on this device. For offline play, download [index.html](docs/index.html) using GitHub’s download button and open it in Chrome. The offline copy uses a separate save.
 
 Choose **New journey** to build your character. In the character preview, press **1** or **2** to try either finisher before entering the court.
 
