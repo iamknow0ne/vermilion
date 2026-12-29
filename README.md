@@ -4,9 +4,13 @@
 
 Fight through five trials as Ren, switching between five weapons in a painted isometric action RPG.
 
-## Brushfire · v6.0
+## After Dusk · v7.0
 
-Open the game in a desktop browser with WebGL 2 enabled. The first load includes the artwork, music and game engine in a single 15 MB file. Checkpoints and settings stay in this browser on this device. For offline play, download [index.html](docs/index.html) using GitHub’s download button and open it in Chrome. The offline copy uses a separate save.
+The Fox cuts down and returns with a rising stroke. The Iron Oni alternates between a straight punch, an uppercut and a two-fist slam. The Bell Keeper swings the hammer across the court, brings it down diagonally and leaps into a ground strike. Watch the colored light on the masks during the windup. A red circle marks a slam. Dodge or move outside it before the landing.
+
+The two courts now share textured brushwork with the fighters. The last two trials take place at dusk. Choose the perspective camera for a view of the temple lights across the lake.
+
+Open the game in a desktop browser with WebGL 2 enabled. The first load includes the artwork, music and game engine in a single 16.8 MB file. Checkpoints and settings stay in this browser on this device. For offline play, download [index.html](docs/index.html) using GitHub’s download button and open it in Chrome. The offline copy uses a separate save.
 
 Choose **New journey** to build your character. In the character preview, press **1** or **2** to try either finisher before entering the court.
 
